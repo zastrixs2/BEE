@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "note": "yaw = degrees turned per mouse count at in-game sensitivity 1. Raise version when you change this file; the app picks it up from GitHub within a day.",
+  "games": [
+    { "name": "Counter-Strike 2", "yaw": 0.022 }, { "name": "CS:GO", "yaw": 0.022 }, { "name": "Counter-Strike: Source", "yaw": 0.022 },
+    { "name": "Valorant", "yaw": 0.07, "dec": 3 }, { "name": "Apex Legends", "yaw": 0.022 }, { "name": "Titanfall 2", "yaw": 0.022 },
+    { "name": "Overwatch 2", "yaw": 0.0066, "dec": 2 }, { "name": "Call of Duty (all recent)", "yaw": 0.0066, "dec": 2 }, { "name": "Destiny 2", "yaw": 0.0066, "dec": 0 },
+    { "name": "Rainbow Six Siege", "yaw": 0.00572957795, "dec": 0 }, { "name": "Fortnite (percent)", "yaw": 0.005555, "dec": 1 },
+    { "name": "Team Fortress 2", "yaw": 0.022 }, { "name": "Garry's Mod", "yaw": 0.022 }, { "name": "Left 4 Dead 2", "yaw": 0.022 }, { "name": "Half-Life 2", "yaw": 0.022 }, { "name": "Portal 2", "yaw": 0.022 }, { "name": "Black Mesa", "yaw": 0.022 },
+    { "name": "Quake Champions", "yaw": 0.022 }, { "name": "Quake Live", "yaw": 0.022 },
+    { "name": "Minecraft Java (percent)", "minecraft": true, "dec": 0 }
+  ]
+}
