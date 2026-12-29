@@ -26,9 +26,9 @@ Game servers · Macros · Controller mapping · Notes over your game · Game nig
 | **On screen** | Notes, a see-through second screen, a text grabber and quick search that sit on top of your game. |
 | **Friends** | Game night picker, spin the wheel, tournament brackets, coin flip, share codes and a punishment wheel for when you die. |
 | **Game tools** | Sensitivity converter, recipe calculator, free games and deals in your own currency, and a list of your alt accounts. |
-| **Mini games** | Blackjack, roulette and heads or tails with pretend coins. No real money anywhere. |
+| **Mini games** | Blackjack, full-screen roulette and heads or tails with pretend coins. No real money anywhere. |
 | **What to watch** | Roll for an anime, a movie, a trilogy or a show, or from your own watchlist. |
-| **Create** | Video editor that finds your recordings, image editor with object selection, and Isaac video ideas. |
+| **Create** | Video editor that finds your recordings, with a picture timeline and undo, image editor with object selection, and Isaac video ideas. |
 | **This PC** | Copy your files, game saves and settings to a drive and put them back on a new PC, use your phone as a remote, and remember which graphics driver worked. |
 
 ## Screenshots
@@ -37,7 +37,7 @@ Game servers · Macros · Controller mapping · Notes over your game · Game nig
 |---|---|
 | ![A server's page with its address, status and live graphs](images/overview.jpg) | ![New Team Fortress 2 server window](images/modes.jpg) |
 
-| Controller mapping | Roulette with chips you drag |
+| Controller mapping | Roulette with bets between numbers |
 |---|---|
 | ![Controller page with a drawn controller and key choices](images/controller.jpg) | ![Roulette wheel, table and chips](images/roulette.jpg) |
 
