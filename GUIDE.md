@@ -12,13 +12,13 @@ Closing the window does **not** stop your servers. BEE keeps running in the back
 
 | Section | What's in it |
 |---|---|
-| **Automation** | **Auto clicker:** clicks at the speed you pick, one key starts and stops it. **Macros:** record mouse and keyboard once, play it back. **Download scheduler:** leave big downloads for the night, then have the PC turn itself off. **Controller:** give every button a key, with long press, double press, repeat and layers. |
-| **On screen** | **Notes** with alarms, a see-through **second screen**, a **text grabber** and **quick search**, all on top of your game. Games need to run in borderless or windowed mode for these. |
+| **Automation** | **Auto clicker:** clicks at the speed you pick, one key starts and stops it. Pick **Background window** and it clicks there while you use another one (some games ignore that). **Macros:** record mouse and keyboard once, play it back. **Download scheduler:** leave big downloads for the night, then have the PC turn itself off. **Controller:** give every button a key, with long press, double press, repeat and layers. |
+| **On screen** | **Notes** with checklists and reminders (type "pizza in 20 min" or "raid friday 8pm"), a see-through **second screen**, a **text grabber** and **quick search**, all on top of your game. Games need to run in borderless or windowed mode for these. |
 | **Friends** | **Game night picker**, **spin the wheel**, **tournament maker**, **share codes**, **coin flip** and the **punishment wheel**. |
 | **Game tools** | **Sensitivity converter**, **recipe calculator** (Minecraft and Palworld), **free games and deals** with prices for your region, and **alt accounts** (passwords are locked to this PC). |
 | **Mini games** | **Blackjack**, **roulette**, **heads or tails** and an **online table**, all sharing one pile of pretend coins with a daily bonus. |
 | **What to watch** | **Random anime** and **movies and TV**, also from your own MyAnimeList, Letterboxd or IMDb list. |
-| **Create** | **Video editor**, **image editor** and **Isaac video ideas**. |
+| **Create** | **Video editor**, **image editor**, **video ideas** for Isaac or anything else, and **Isaac mods**: add a zip, a folder or a Workshop mod, and switch mods on and off. For a Workshop mod Steam hasn't downloaded yet, press Subscribe on the page that opens and BEE adds it. Removed mods are kept in BEE's backups. |
 | **This PC** | **New PC**, **phone remote** and **graphics driver** history. |
 
 Press the star on a tool to keep it on Home.

@@ -22,13 +22,13 @@ Game servers · Macros · Controller mapping · Notes over your game · Game nig
 | | |
 |---|---|
 | **Game servers** | Run Palworld, Minecraft, Terraria, Counter-Strike 2, Garry's Mod, Team Fortress 2, Rust, Project Zomboid, Hytale and Subnautica servers on your own PC. |
-| **Automation** | Auto clicker, macro recorder, download scheduler, and a controller mapper for games that only have keyboard and mouse. |
-| **On screen** | Notes, a see-through second screen, a text grabber and quick search that sit on top of your game. |
+| **Automation** | Auto clicker and macro recorder that can click in a background window while you use another one, download scheduler, and a controller mapper for games that only have keyboard and mouse. |
+| **On screen** | Notes, checklists, reminders you type in plain words ("pizza in 20 min"), a see-through second screen, a text grabber and quick search that sit on top of your game. |
 | **Friends** | Game night picker, spin the wheel, tournament brackets, coin flip, share codes and a punishment wheel for when you die. |
 | **Game tools** | Sensitivity converter, recipe calculator, free games and deals in your own currency, and a list of your alt accounts. |
 | **Mini games** | Blackjack, full-screen roulette and heads or tails with pretend coins. No real money anywhere. |
 | **What to watch** | Roll for an anime, a movie, a trilogy or a show, or from your own watchlist. |
-| **Create** | Video editor that finds your recordings, with a picture timeline and undo, image editor with object selection, and Isaac video ideas. |
+| **Create** | Video editor that finds your recordings, with a picture timeline and undo, image editor with object selection, video ideas with every shot written out, and one-click mods for The Binding of Isaac. |
 | **This PC** | Copy your files, game saves and settings to a drive and put them back on a new PC, use your phone as a remote, and remember which graphics driver worked. |
 
 ## Screenshots
@@ -40,6 +40,10 @@ Game servers · Macros · Controller mapping · Notes over your game · Game nig
 | Controller mapping | Roulette with bets between numbers |
 |---|---|
 | ![Controller page with a drawn controller and key choices](images/controller.jpg) | ![Roulette wheel, table and chips](images/roulette.jpg) |
+
+| Video ideas, shot by shot | Notes and reminders |
+|---|---|
+| ![Video ideas page with a script](images/ideas.jpg) | ![Notes page with a checklist and a reminder box](images/notes.jpg) |
 
 | Things for game night | The punishment wheel |
 |---|---|
@@ -88,6 +92,7 @@ BEE is separate from Brody's Server Setter Upper (BSSU). You can keep both: if B
 ## Good to know
 
 - **New in 1.00:** the controller mapper, phone remote and New PC tool pass their own checks, but haven't been tried on many different controllers, phones and PCs yet. Keep your old PC's files until you've looked through the new one.
+- **Clicking in a background window** works in many programs, but some games ignore it. Use the normal mouse mode for those.
 - **Macros and controller mapping** can be against a game's rules, so check before using them online.
 - **CurseForge** needs your own free API key from [console.curseforge.com](https://console.curseforge.com/). Paste it in **Settings**. Modrinth works without one.
 - **Minecraft** asks you to agree to Mojang's EULA before a server can start.
@@ -105,4 +110,4 @@ Found a bug or have an idea? [Open an issue](https://github.com/zastrixs2/BEE/is
 
 The [guide](GUIDE.md) covers every page.
 
-<sub>BEE is a fan-made tool. It isn't affiliated with Pocketpair, Mojang, Microsoft, Re-Logic, Valve, Facepunch Studios, The Indie Stone, Hypixel Studios, CurseForge or Modrinth.</sub>
+<sub>BEE is a fan-made tool. It isn't affiliated with Pocketpair, Mojang, Microsoft, Re-Logic, Valve, Facepunch Studios, The Indie Stone, Hypixel Studios, CurseForge, Modrinth, or the makers of The Binding of Isaac.</sub>
